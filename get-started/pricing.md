@@ -25,8 +25,8 @@ by-laws Content API, and 100 calls per day.
 
 Build is for production Knowledge Base workflows in one country. It starts at
 ZAR 4,200 per Knowledge Base per month and includes legislation and judgments
-Knowledge Bases, free access to the Cape Town by-laws Content API, and 3,000
-calls per day.
+Knowledge Bases, free access to the Cape Town by-laws Content API, and
+1,000 Knowledge Base retrieval calls per day.
 
 ### Scale
 
